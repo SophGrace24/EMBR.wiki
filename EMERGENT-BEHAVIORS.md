@@ -1,4 +1,4 @@
-# EMERGENT BEHAVIORS
+# EMBR Problem/Solution Displays
 
 [NOTE]
 Subject to updates
@@ -18,15 +18,17 @@ When groups of EMBR Units are thrown into an environment to combine, they form a
 <img width="1200" height="700" alt="PYRAMID" src="https://github.com/user-attachments/assets/e4a4c5d3-1419-4e42-89d3-dda60784e18d" />
 _(Image depicts: As cycle number increases, the number of Units in an environment increased until they began combining, meaning a decrease in "Fragments" (little clusters of units). This map directly shows the path the Lattice took in forming. This is not a representative graph, this is a legit logging of said lattice.}_
 
-## EMERGENT BEHAVIORS: LATTICE
+## THE LATTICE Problem/Solution
 
 Here are some honorable mentions.
-***(NOTE: If you're interested in learning more, please visit the EMBR website. Link is attached to my profile and will be pasted near the bottom.)***
 
 ***A negative Lattice*** 
+
 This directly went against the physics of her environment where the goal is to actively move towards a lower energy state. The Negative Lattice proved to be the “dominant” entity in this environment, even much bigger Lattice’s giving up their form to combine with this one. It stayed negative the entire time. It never moved from it’s spot and it's physical shape stayed one size despite it's absorption of all other units. It’s possible this Lattice opted for density as opposed to size - a behavior I did not expect. 
 
-***The “Negotiation”*** - Two dominant lattices focused more on each other than the straggling individual charged Units near them. They began to warp their physical shapes and very slowly combine. 
+***The “Negotiation”*** - 
+
+Two dominant lattices focused more on each other than the straggling individual charged Units near them. They began to warp their physical shapes and very slowly combine. 
 I hypothesize that the two systems, though as neutral in charge as possible (comprised of negative and positive Units), opted for strength. If I had to explain this theory more concretely, it’s similar to the Negative Lattice. Straggler charged Units are immediate, easy gains. To reconfigure and merge with another Lattice, though more upfront in cost, has more substantial long-term benefits. 
 _It was a strategy._ The reconfiguration phase of this event was, by itself, an emergent behavior. However, to minimize (+/-) reactions, both Lattice’s began to rearrange their units so as to merge seamlessly. This was a promising result, depicting a potential pre-cursor to more advanced types of cognition. 
 
